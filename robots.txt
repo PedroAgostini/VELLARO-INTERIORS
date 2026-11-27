@@ -1,0 +1,9 @@
+# Vellaro Interiors
+User-agent: *
+Allow: /
+Disallow: /send.php
+Disallow: /antispam.php
+Disallow: /lp/thank-you
+Disallow: /redirect
+
+Sitemap: https://vellaro.escolats.com.br/sitemap.xml

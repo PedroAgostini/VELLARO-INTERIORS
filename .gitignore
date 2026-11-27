@@ -1,0 +1,41 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Internal briefs, working notes and visual review artifacts
+/.impeccable/
+/drive/
+/PRODUCT.md
+/vellaro_interiors_llc_brief.md
+/LP - VELLARO INTERIORS LLC.md
+/ONE PAGE - VELLARO INTERIORS LLC.md
+
+# Editors and operating system files
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Dependencies, caches and generated output
+/node_modules/
+/vendor/
+/dist/
+/build/
+/.cache/
+__pycache__/
+*.pyc
+
+# Logs, backups and runtime data
+*.log
+*.bak
+*.tmp
+vellaro_rl_*.json

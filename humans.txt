@@ -1,0 +1,19 @@
+/* TEAM */
+Client: Vellaro Interiors LLC
+Contact: vellaro.interiors.llc [at] gmail.com
+Location: Billerica, Massachusetts, USA
+
+Design and development: Eu Sou TS
+Site: https://eusouts.com.br/
+Location: Brazil
+
+/* THANKS */
+Fonts: Bodoni Moda and Jost (SIL Open Font License)
+3D: three.js (MIT License)
+
+/* SITE */
+Last update: 2026/11/27
+Language: English (en-US)
+Standards: HTML5, CSS3, ES2020, Schema.org, WCAG 2.2 AA
+Components: Static HTML, CSS and JavaScript, PHP form handler, three.js
+Software: Visual Studio Code, Claude Code
