@@ -36,7 +36,7 @@
 .lp-step{border:0;margin:0;padding:0;min-width:0}
 .lp-step__q{padding:0;margin:0 0 16px;font-family:var(--serif);font-size:1.4rem;line-height:1.2;color:var(--charcoal)}
 .lp-step__sub{margin:18px 0 10px;font-weight:500;font-size:.98rem;color:var(--charcoal)}
-.lp-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.lp-tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .lp-tile{position:relative;cursor:pointer}
 .lp-tile input,.lp-chip input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
 .lp-tile span{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:104px;padding:14px 8px;text-align:center;font-size:.95rem;font-weight:500;line-height:1.2;color:var(--charcoal);background:#fbf8f3;border:1px solid rgba(29,27,24,.16);border-radius:10px;transition:border-color .25s var(--ease),background-color .25s var(--ease),color .25s var(--ease),transform .25s var(--ease)}
@@ -84,11 +84,11 @@
 .lp-services{background:var(--paper);color:var(--charcoal)}
 .lp-services .display,.lp-how .display,.lp-faq .display{color:var(--charcoal)}
 .lp-services .display em,.lp-how .display em,.lp-faq .display em{color:var(--bronze-ink)}
-.lp-svc{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,28px)}
+.lp-svc{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2vw,28px)}
 .lp-svc__card{background:#fbf8f3;border:1px solid var(--line-dark);border-radius:10px;overflow:hidden}
 .lp-svc__card img{width:100%;aspect-ratio:3/2;object-fit:cover}
 .lp-svc__card div{padding:22px 24px 26px}
-.lp-svc__card h3{font-family:var(--serif);font-size:1.5rem;color:var(--charcoal);margin-bottom:8px}
+.lp-svc__card h3{font-family:var(--serif);font-size:1.4rem;color:var(--charcoal);margin-bottom:8px}
 .lp-svc__card p{margin:0;font-size:1rem;color:var(--charcoal-2)}
 
 .lp-work{background:var(--ink)}
@@ -230,3 +230,17 @@
   .lp-hero__quote{display:none}
   .lp-hero__title{font-size:clamp(2.2rem,7vh,3.4rem)}
 }
+
+/* Eight services: compact tiles that keep the hero inside one screen */
+.lp-tile span{font-size:.86rem;padding:12px 6px;min-height:96px}
+@media (max-width:1100px){.lp-tiles{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:860px){
+  .lp-tiles{grid-template-columns:repeat(2,1fr);gap:8px}
+  .lp-tile span{flex-direction:row;justify-content:flex-start;gap:10px;min-height:56px;padding:8px 12px;text-align:left;font-size:.9rem}
+  .lp-tile svg{width:26px;height:26px;flex:none}
+}
+
+/* Header call button: number on wide screens, "Call" on narrow phones */
+.lp-top__call{white-space:nowrap}
+.lp-top__short{display:none}
+@media (max-width:480px){.lp-top__num{display:none}.lp-top__short{display:inline}}
